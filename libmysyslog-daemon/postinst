@@ -1,0 +1,11 @@
+#!/bin/sh
+set -e
+if [ "$1" = configure ]; then
+    if command -v systemctl >/dev/null 2>&1; then
+        systemctl enable mysyslog-daemon.service >/dev/null 2>&1 || true
+        if [ -d /run/systemd/system ]; then
+            systemctl daemon-reload || true
+            systemctl start mysyslog-daemon.service || true
+        fi
+    fi
+fi

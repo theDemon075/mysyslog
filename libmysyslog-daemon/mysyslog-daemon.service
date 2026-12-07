@@ -1,0 +1,14 @@
+[Unit]
+Description=MySyslog educational logging daemon
+After=local-fs.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/mysyslog-daemon
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+NoNewPrivileges=true
+UMask=0027
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+if [ "$1" = remove ] && command -v systemctl >/dev/null 2>&1; then
+    if [ -d /run/systemd/system ]; then
+        systemctl stop mysyslog-daemon.service || true
+    fi
+    systemctl disable mysyslog-daemon.service >/dev/null 2>&1 || true
+fi

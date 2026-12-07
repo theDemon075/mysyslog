@@ -1,0 +1,8 @@
+Package: mysyslog-daemon
+Version: 1.0-1
+Section: utils
+Priority: optional
+Architecture: ARCH
+Maintainer: MySyslog Lab <lab@example.invalid>
+Depends: libmysyslog (= 1.0-1), libmysyslog-text (= 1.0-1), libmysyslog-json (= 1.0-1), libc6 (>= 2.34), systemd
+Description: MySyslog periodic logging service

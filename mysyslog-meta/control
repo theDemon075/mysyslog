@@ -1,0 +1,8 @@
+Package: mysyslog-meta
+Version: 1.0-1
+Section: utils
+Priority: optional
+Architecture: all
+Maintainer: MySyslog Lab <lab@example.invalid>
+Depends: libmysyslog (= 1.0-1), libmysyslog-text (= 1.0-1), libmysyslog-json (= 1.0-1), mysyslog-client (= 1.0-1), mysyslog-daemon (= 1.0-1)
+Description: Complete MySyslog educational suite

@@ -1,0 +1,10 @@
+/build/
+/repo/
+*.o
+*.so
+*.deb
+*.log
+*~
+.vscode/
+.idea/
+.~lock.*
